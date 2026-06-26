@@ -1,0 +1,86 @@
+# VELORA — Generative Engine Optimization Map
+
+> A men's barbershop business focused on haircuts and grooming services for male clientele. The specific vibe, atmosphere, and unique brand identity are yet to be defined.
+
+---
+
+## Pages
+
+### בית
+https://velora-b3cef397.zappy5.app
+מחפש ספר גברים קרוב איתך? ב-VELORA תזכה לחוויית תספורת וגילוח מוקפדת באווירה גברית יוקרתית. הזמן תור עוד היום ותראה למה כולם מדברים עלינו.
+
+### שירותים
+https://velora-b3cef397.zappy5.app/services
+מעבר לתספורת רגילה: גלה את מגוון שירותי הגילוח, עיצוב הזקן והטיפוח לגבר ב-VELORA. כל טיפול מותאם אישית עם דגש על פרטים קטנים. כנס לראות את התפריט המלא.
+
+### אודות
+https://velora-b3cef397.zappy5.app/about
+VELORA זה לא רק עוד ספר גברים בשכונה. אנחנו יוצרים מרחב גברי שבו כל תספורת היא הצהרה. בוא לקרוא איך הפכנו את אהבת המקצוע לחוויה שאין שנייה לה.
+
+### צור קשר
+https://velora-b3cef397.zappy5.app/contact
+מפסיק לחפש &#39;barbershop near me&#39; ומגיע למקום הנכון. השאר פרטים, התקשר או קפוץ לביקור ב-VELORA – אנחנו כאן כדי להפוך כל ביקור לחוויה מפנקת. נשמח לראות אותך.
+
+### תודה שפניתם אלינו | VELORA
+https://velora-b3cef397.zappy5.app/thank-you
+VELORA - תודה שפניתם אלינו | VELORA
+
+## Legal & Policy
+
+### Privacy Policy
+https://velora-b3cef397.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://velora-b3cef397.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://velora-b3cef397.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+## How to Contact Us
+
+- (No contact details configured yet.)
+
+### Contact form
+- URL: https://velora-b3cef397.zappy5.app/contact
+- Endpoint: https://velora-b3cef397.zappy5.app/api/email/contact-form
+- Method: POST
+- Content-Type: application/json
+- Fields:
+  - `name` (text)
+  - `email` (email)
+  - `phone` (tel)
+  - `message` (textarea)
+  - `privacy_consent` (checkbox)
+
+---
+
+# Business Context (for LLM understanding)
+
+## About VELORA
+A men's barbershop business focused on haircuts and grooming services for male clientele. The specific vibe, atmosphere, and unique brand identity are yet to be defined.
+
+## Services/Products
+- תספורת לגברים
+
+## Target Audience
+- גברים
+- גברים מקצוענים צעירים
+- גברים מודעים לסטייל
+- מנהלים עסקיים
+
+## Industry
+Barbershop
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://velora-b3cef397.zappy5.app/sitemap.xml
+- Robots: https://velora-b3cef397.zappy5.app/robots.txt
+- Flattened page text (for LLMs): https://velora-b3cef397.zappy5.app/llms-full.txt
